@@ -1,4 +1,5 @@
 **1. Height sensor**
+
 Detects the person and starts to count his water consumption.
 
 **2. Shower sensor**
