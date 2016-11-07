@@ -1,1 +1,1 @@
-Welcome bitches
+This is the wiki of an Arduino project developed in 2016.
