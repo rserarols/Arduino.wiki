@@ -1,0 +1,6 @@
+- Arduino ref.A00053 (19,50+IVA)
+- Sensor ultrasound HC-SR04 (1,68+IVA)
+- Sensor flow / water flux
+- Servo ref. T010050 (5,85)
+- Bluetooth modules ref. JYMCUH06 (9,60)
+- Servo module?
