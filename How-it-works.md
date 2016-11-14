@@ -7,3 +7,8 @@ Detects the person and starts to count his water consumption.
 * Sends the data via Bluetooth / Wifi / RF
 * It is translated to the liquid unity
 * Motor pushes the mechanism according to consumption
+
+´´´
+
+fas peste
+´´´
