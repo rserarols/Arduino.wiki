@@ -8,14 +8,18 @@ Detects the person and starts to count his water consumption.
 * It is translated to the liquid unity
 * Motor pushes the mechanism according to consumption
 
-```
+## Interior
+**Arduino 1**
 
-Void setup() {
+* Height sensor (input)
+* 2 Servo Motors (output)
+* Bluetooth slave
 
-}
- 
-if(Neutral==1){
-rgbled = nocolor;
-}
+**Arduino 2**
 
-```
+* Shower sensor
+* Bluetooth master
+
+## Mechanisms
+
+For the servomotors we are going to use a rack and pinion mechanism to lower the pistons.
