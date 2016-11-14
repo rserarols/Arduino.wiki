@@ -24,4 +24,4 @@ Detects the person and starts to count his water consumption.
 
 For the servomotors we are going to use a rack and pinion mechanism to lower the pistons.
 
-![](http://es.tinypic.com/r/2ns84lk/9)
+![circuit](http://i66.tinypic.com/2ns84lk.png)
