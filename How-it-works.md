@@ -8,8 +8,14 @@ Detects the person and starts to count his water consumption.
 * It is translated to the liquid unity
 * Motor pushes the mechanism according to consumption
 
-´´´
+```
 
-fas peste
+Void setup() {
 
-´´´
+}
+ 
+if(Neutral==1){
+rgbled = nocolor;
+}
+
+```
