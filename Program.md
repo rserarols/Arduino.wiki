@@ -114,3 +114,5 @@ void pulseCounter()
 }
 
 ```
+Connecting arduino with bluetooth HC-05
+http://www.instructables.com/id/Arduino-Bluetooth-Master-and-Slave-Using-Any-HC-05/
