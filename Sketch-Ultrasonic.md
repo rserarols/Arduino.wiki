@@ -57,5 +57,5 @@ void loop() {
 }
 
 
-//http://arduinobasics.blogspot.com.es/2012/11/arduinobasics-hc-sr04-ultrasonic-sensor.html
+//Code comes from: http://arduinobasics.blogspot.com.es/2012/11/arduinobasics-hc-sr04-ultrasonic-sensor.html
 ```
