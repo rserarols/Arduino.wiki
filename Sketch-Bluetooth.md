@@ -52,7 +52,8 @@ void loop()
     c = Serial.read();
     BTSerial.write(c);
 
-    // Echo the user input to the main window. The ">" character indicates the user entered text.
+    // Echo the user input to the main window. The ">" character
+    // indicates the user entered text.
     if (NL) {
       Serial.print(">");
       NL = false;
