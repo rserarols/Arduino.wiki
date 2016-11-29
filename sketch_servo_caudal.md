@@ -1,6 +1,4 @@
 ```
-
-
 #include<Servo.h>
 Servo ser1;
 
