@@ -213,3 +213,57 @@ void loop() {
 //code comes from https://www.youtube.com/watch?v=cSM0wh97PjM
 
 ```
+Bluetooth Code
+```
+#include <SoftwareSerial.h>
+SoftwareSerial BTSerial(10, 11); //  TX,RX
+
+char c = ' ';
+boolean NL = true;
+
+void setup()
+{
+
+  Serial.begin(9600);
+  Serial.println("Sketch HC-05");
+  Serial.println("Arduino with HC-05 is ready");
+  Serial.println("Make sure Both NL & CR are set");
+  Serial.println("");
+
+  //Set to HC-05 default baud rate, found using AT+UART.  It is usually 38400.
+  BTSerial.begin(38400);
+  Serial.println("BTserial started at 38400");
+  Serial.println("");
+  
+}
+
+void loop()
+{
+  // Read from the Bluetooth module and send to the Arduino Serial Monitor
+  if (BTSerial.available())
+  {
+    c = BTSerial.read();
+    Serial.write(c);
+  }
+
+  // Read from the Serial Monitor and send to the Bluetooth module
+  if (Serial.available())
+  {
+    c = Serial.read();
+    BTSerial.write(c);
+
+    // Echo the user input to the main window. The ">" character
+    // indicates the user entered text.
+    if (NL) {
+      Serial.print(">");
+      NL = false;
+    }
+    Serial.write(c);
+    if (c == 10) {
+      NL = true;
+    }
+  }
+}
+
+//code comes from: http://www.instructables.com/id/Arduino-Bluetooth-Master-and-Slave-Using-Any-HC-05/
+```
