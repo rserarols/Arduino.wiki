@@ -1,4 +1,4 @@
-´´´
+```
 //  by Brandon Plumbo AKA Riftliger
 //  original version from Martyn Currey http://www.martyncurrey.com/
 //  HC-05 universal test sketch to enter AT-commands
@@ -63,4 +63,4 @@ void loop()
     }
   }
 }
-´´´
+```
