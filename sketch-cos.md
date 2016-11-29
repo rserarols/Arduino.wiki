@@ -1,9 +1,10 @@
-#include<Servo.h>
+```
+include<Servo.h>
 Servo ser1;
 Servo ser2;
 
-#define trigPin 13
-#define echoPin 12
+define trigPin 13
+define echoPin 12
 
 byte statusLed    = 13;
 
@@ -120,3 +121,4 @@ void pulseCounter()
   // Increment the pulse counter
   pulseCount++;
 }
+```
