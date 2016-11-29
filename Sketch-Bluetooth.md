@@ -1,4 +1,3 @@
-```
 //  by Brandon Plumbo AKA Riftliger
 //  original version from Martyn Currey http://www.martyncurrey.com/
 //  HC-05 universal test sketch to enter AT-commands
@@ -15,6 +14,7 @@
 //
 //  The HC-05 modules require both CR and NL
 
+```
 #include <SoftwareSerial.h>
 SoftwareSerial BTSerial(10, 11); //  TX,RX
 
