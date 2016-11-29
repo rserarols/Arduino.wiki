@@ -72,8 +72,6 @@ void loop()
 
     unsigned int frac;
 
-
-
     Serial.print(totalMilliLitres);
     Serial.println("mL");
 
@@ -108,8 +106,6 @@ void loop()
     ser2.write(val);
     ser1.write(0);
   }
-
-
 
 }
 
