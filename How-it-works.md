@@ -22,6 +22,6 @@ Detects the person and starts to count his water consumption.
 
 ## Mechanisms
 
-For the servomotors we are going to use a rack and pinion mechanism to lower the pistons.
+At first, for the servomotors we were going to use a rack and pinion mechanism to lower the pistons; but finally we thought the best option was to use a metal spring that pushes the pistons up & down.
 
 ![circuit](http://i66.tinypic.com/2ns84lk.png)
