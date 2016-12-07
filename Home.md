@@ -1,5 +1,4 @@
-This is the wiki of an Arduino project developed in 2016.
-We are Jesús, Gerard & Ricard.
+This is the wiki of an Arduino project developed in 2016 developed by Jesús, Gerard & Ricard.
 
 ### Index
 
