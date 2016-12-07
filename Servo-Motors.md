@@ -1,3 +1,5 @@
+We are using two Servo Motors (simulating two people) to try the functioning of our gadget. They are two Servo Motors that rotate 180º, connected via a metal spring that forces to lower the pistons that low the water.
+
 ```
 #include<Servo.h>
 Servo ser1;
