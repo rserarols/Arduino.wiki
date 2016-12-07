@@ -11,6 +11,6 @@ This is the wiki of an Arduino project developed in 2016 developed by Jesús Car
 ### Components
 
 * [Servo Motors](https://github.com/rserarols/Arduino/wiki/Servo-Motors)
+* [Servo Motors & Flow sensor](https://github.com/rserarols/Arduino/wiki/Servo-Motors-&-Flow-sensor)
 * [Ultrasonic sensor (HC SR04)](https://github.com/rserarols/Arduino/wiki/Ultrasonic-sensor-(HC-SR04))
 * [Bluetooth sensors (HC 05)](https://github.com/rserarols/Arduino/wiki/Bluetooth-sensors-(HC-05))
-* [Servo Motors & Flow sensor](https://github.com/rserarols/Arduino/wiki/Servo-Motors-&-Flow-sensor)
