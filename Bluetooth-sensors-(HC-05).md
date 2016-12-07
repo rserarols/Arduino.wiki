@@ -1,4 +1,6 @@
-To connect the two Arduino Nanos we wanted to link them via two Bluetooth sensors (HC-05). To do this, they must be programmed one of them as the master and the other one as the slave. Following all the steps seen in [instructables](http://www.instructables.com/id/Arduino-Bluetooth-Master-and-Slave-Using-Any-HC-05/), 
+To connect the two Arduino Nanos without any cabling between the shower head and the results box, we decided to link them via two Bluetooth sensors (HC-05). To do this, they must be programmed one of them as the master and the other one as the slave.
+
+First we had to download a driver from Following all the steps seen in [instructables](http://www.instructables.com/id/Arduino-Bluetooth-Master-and-Slave-Using-Any-HC-05/), 
 
 ```
 //  by Brandon Plumbo AKA Riftliger
