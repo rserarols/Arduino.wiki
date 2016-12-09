@@ -1,4 +1,4 @@
-We are using two Servo Motors (simulating two people) to try the functioning of our gadget. They are two Servo Motors that rotate 180º, connected via a metal spring that forces to lower the pistons that low the water.
+We are using two Servo Motors (simulating two different people) to try the functioning of our gadget. They are two Servo Motors that rotate 180º, connected via a metal spring that forces to lower the pistons that low the water.
 
 Below there's the code we used to check if they work (extracted from [youtube](https://www.youtube.com/watch?v=cSM0wh97PjM)):
 
