@@ -1,4 +1,4 @@
-
+This is the final code for our project:
 ```
 
 #define trigPin 13
