@@ -4,3 +4,4 @@ The thing is that the amount of liters spent with showers is going to generate a
 
 This way we generate kind of a game amongst your friends / flatmates and besides we try to educate people taking in account how much water we spent on our daily life.
 
+<a href="http://es.zimagez.com/zimage/img079637.php" target="_blank" title="Foto alojada por zimagez.com"><img src="http://es.zimagez.com/miniature/img079637.jpg" alt="Foto alojada por zimagez.com" /></a>
