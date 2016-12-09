@@ -3,9 +3,11 @@ The Flow sensor measures the amount of water that goes through the shower and tr
 To check the Flow sensor we used this [font](http://diyhacking.com/projects/FlowMeterDIY.ino) as a reference. Below, there's the Flow sensor code and the code together with the Servo motors functioning.
 
 ![Flow meter sensor](https://s24.postimg.org/nmqm8o451/IMG_5760.jpg)
-Flow meter sensor
+_Flow meter sensor_
+
 
 ![Servo Motor](https://s24.postimg.org/4vv275tdx/IMG_5755.jpg)
+_Servo motor_
 ### Flow sensor
 ```
 /*
