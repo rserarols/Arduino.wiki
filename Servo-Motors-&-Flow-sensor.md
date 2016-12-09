@@ -5,6 +5,7 @@ To check the Flow sensor we used this [font](http://diyhacking.com/projects/Flow
 ![Flow meter sensor](https://s24.postimg.org/nmqm8o451/IMG_5760.jpg)
 Flow meter sensor
 
+![Servo Motor](https://s24.postimg.org/4vv275tdx/IMG_5755.jpg)
 ### Flow sensor
 ```
 /*
