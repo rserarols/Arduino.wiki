@@ -29,3 +29,6 @@ _Arduino Nano board_
 At first, for the servomotors we were going to use a rack and pinion mechanism to lower the pistons; but finally we thought the best option was to use a metal **spring** that pushes the pistons up & down.
 
 ![circuit](http://i66.tinypic.com/2ns84lk.png)
+
+![](https://s28.postimg.org/6wljg7lbh/IMG_0796.jpg)
+_The mechanism that runs the pistons_
