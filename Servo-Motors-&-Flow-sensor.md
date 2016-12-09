@@ -1,4 +1,6 @@
-The Flow
+The Flow sensor measures the amount of water that goes through the shower and traduces this quantity to the servo, making it rotate in a small scale (to embrace the two months that last the bill payment) and translating it to water tubes display.
+
+To check the Flow sensor we used this [font](http://diyhacking.com/projects/FlowMeterDIY.ino) as a reference. Below, there's the code together with the Servo motors functioning.
 
 ```
 #include<Servo.h>
