@@ -2,7 +2,7 @@ To connect the two Arduino Nanos without any cabling between the shower head and
 
 First we had to download a driver from [WCH](http://www.wch.cn/download/CH341SER_MAC_ZIP.html) but it didn't work with our Mac because it was working with Sierra's software. What happened was that each time we connected the Arduino Nano into our computer it collapsed. What next? We looked for another driver according to our software, and we found [this one](https://github.com/jdunmire/HC05).
 
-![Bluetooth sensor](https://s18.postimg.org/rszpg88fd/IMG_5758.jpg)
+![Bluetooth sensor](https://s17.postimg.org/kxyrj05en/IMG_5757.jpg)
 _Bluetooth sensor_
 
 
