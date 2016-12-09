@@ -9,6 +9,10 @@ Detects the person and starts to count his water consumption.
 * Motor pushes the mechanism according to consumption
 
 ## Interior
+
+![Arduino Nano](https://s18.postimg.org/rszpg88fd/IMG_5758.jpg)
+_Arduino Nano board_
+
 **Arduino 1**
 
 * Height sensor (input)
