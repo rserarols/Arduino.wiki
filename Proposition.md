@@ -5,5 +5,6 @@ The thing is that the amount of liters spent with showers is going to generate a
 This way we generate kind of a game amongst your friends / flatmates and besides we try to educate people taking in account how much water we spent on our daily life.
 
 ![](https://s28.postimg.org/gif3wich9/IMG_0795_02.jpg)
-
+_Designed system_
 ![](https://s28.postimg.org/6wljg7lbh/IMG_0796.jpg)
+_The mechanism that runs the pistons_
