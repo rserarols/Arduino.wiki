@@ -3,6 +3,7 @@ one's height is directly linked to a Servo motor, making different related profi
 
 ![Ultrasonic Sensor](https://s27.postimg.org/evqb79x77/IMG_5759.jpg)
 _Ultrasonic sensor_
+
 The code used for checking the Ultrasonic sensor (HC SR04) is extracted from [here](http://arduinobasics.blogspot.com.es/2012/11/arduinobasics-hc-sr04-ultrasonic-sensor.html).
 
 ```
