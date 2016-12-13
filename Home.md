@@ -5,7 +5,7 @@ This is the wiki of an Arduino project developed in 2016 developed by Jesús Car
 * [First ideas](https://github.com/rserarols/Arduino/wiki/First-ideas)
 * [Proposition](https://github.com/rserarols/Arduino/wiki/Proposition)
 * [How it works](https://github.com/rserarols/Arduino/wiki/How-it-works)
-* [Materials list](https://github.com/rserarols/Arduino/wiki/Materials-list)
+* [Materials list (w. prices)](https://github.com/rserarols/Arduino/wiki/Materials-list)
 * [PseudoCode](https://github.com/rserarols/Arduino/wiki/PseudoCode)
 * [Model & Video](https://github.com/rserarols/Arduino/wiki/9.-Model-&-Video)
 
